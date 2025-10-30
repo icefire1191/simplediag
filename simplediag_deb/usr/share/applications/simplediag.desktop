@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=SimpleDiag
+Exec=simplediag
+Icon=utilities-terminal
+Type=Application
+Terminal=true
+Categories=Utility;

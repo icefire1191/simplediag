@@ -1,0 +1,7 @@
+simplediag (1.0) stable; urgency=low
+
+  * Initial release
+  * Includes disk, memory, DNS, network, and uptime checks
+  * Supports --fix flag for automated cleanup
+
+ -- Michael Pugh  Wed, 29 Oct 2025 20:30:00 EDT
